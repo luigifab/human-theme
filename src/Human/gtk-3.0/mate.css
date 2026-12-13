@@ -93,7 +93,7 @@ frame.mate-tabwin > border {
 .mate-panel-menu-bar .mate-panel-button {
 	margin: 0;
 	padding: 0;
-	color: @theme_fg; /* mainly for mate keyboard layout indicator applet, but apply almost everywhere */
+	color: @theme_fg; /* mainly for mate keyboard layout indicator applet, but applies almost everywhere */
 	border: 0;
 	border-radius: 0;
 	background: @theme_bg;

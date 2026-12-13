@@ -10,7 +10,7 @@ export FREETYPE_PROPERTIES="truetype:interpreter-version=35"
 # CSD windows are disabled by default
 #  (unset/no) GTK_CSD : remove CSD (gtk3-classic default)
 #    export GTK_CSD=0 : Normal GTK 3 behaviour (application decides)
-#    export GTK_CSD=1 : forced CSDs (unusable with Mate v1.26, almost with v1.28.3)
+#    export GTK_CSD=1 : forced CSDs (unusable with MATE v1.26, almost with v1.28.3)
 
 # with gtk3-classic → https://github.com/lah7/gtk3-classic/blob/master/other__default-settings.patch
 # set scrollbars always visible... (gtk3-classic default) it's to be sure

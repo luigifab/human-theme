@@ -20,9 +20,21 @@
  * but without any warranty, without even the implied warranty of
  * merchantability or fitness for a particular purpose. See the
  * GNU General Public License (GPL) for more details.
+ *
+ *
+ * How to inspect the Firefox interface (Browser Toolbox)
+ * 1. in about:config, set devtools.chrome.enabled and devtools.debugger.remote-enabled to true
+ *    (or in the developer tools settings: "Enable browser chrome and add-on debugging toolboxes" and "Enable remote debugging")
+ * 2. press Ctrl+Alt+Shift+I, then click OK in the confirmation dialog
+ *    (set devtools.debugger.prompt-connection to false to skip this dialog)
+ * 3. for menus and popups: in the toolbox menu (top right), check "Disable popup auto-hide",
+ *    then the menu stays open until Escape, and you can select it with the inspector
+ *    (this option is reset when the toolbox is closed)
+ *
+ * To switch the Firefox interface to RTL
+ *  document.documentElement.setAttribute("localedir", "rtl"); document.documentElement.style.direction = "rtl";
  */
 
-/* document.documentElement.setAttribute("localedir", "rtl"); document.documentElement.style.direction = "rtl"; */
 /* #PanelUI-button { display: none !important; } /* burger menu */
 #tab-preview-panel { display: none !important; } /* tabs tooltips */
 #pageActionButton { display: none !important; } /* page actions in address bar */

@@ -22,7 +22,7 @@
  * GNU General Public License (GPL) for more details.
  */
 
-QToolButton[hasMenu="true"] {
+QToolBar QToolButton[hasMenu="true"] {
 	padding-left: 29px;
 	padding-right: 0;
 }

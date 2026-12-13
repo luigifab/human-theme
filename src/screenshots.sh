@@ -25,6 +25,7 @@ cd "$(dirname "$0")" || exit 1
 set -euo pipefail
 
 # made by Claude (sudo apt install xdotool imagemagick x11-utils)
+# the most important thing: it's working, that's all
 OUTDIR="$(pwd)/images"
 THUMBDIR="$OUTDIR/thumbs"
 APPS=("awf-gtk2" "awf-gtk3" "env GDK_DISABLE=gl,vulkan GSK_RENDERER=cairo awf-gtk4" "awf-qt4" "awf-qt5" "awf-qt6")
@@ -72,7 +73,7 @@ capture_window_area() {
 
 start_app() {
 	local delay="$1"; shift
-	"$@" &
+	"$@" 2>/dev/null &
 	pid=$!
 	sleep "$delay"
 
@@ -110,6 +111,9 @@ for app_entry in "${APPS[@]}"; do
 			args=()
 			fileprefix="$applabel"
 			if [ "$rtl" = 1 ]; then
+				if [[ "$bin" == awf-qt4 ]]; then
+					continue # no rtl for qt4 screenshots
+				fi
 				if [[ "$bin" == awf-qt* ]]; then
 					args+=(--reverse)
 				else
@@ -119,7 +123,11 @@ for app_entry in "${APPS[@]}"; do
 			fi
 			fileprefix="${fileprefix}${color:+-$color}"
 
-			LC_ALL=C.UTF-8 start_app "$DELAY_LAUNCH" "${cmd[@]}" "${args[@]}" || continue
+			if [[ "$bin" == awf-qt4 ]]; then
+				LC_ALL=C.UTF-8 start_app "$DELAY_LAUNCH" "${cmd[@]}" -stylesheet "$theme/qt4/qt.qss" "${args[@]}" || continue
+			else
+				LC_ALL=C.UTF-8 start_app "$DELAY_LAUNCH" "${cmd[@]}" "${args[@]}" || continue
+			fi
 			capture_window_area "$wid" "${OUTDIR}/${fileprefix}.png"
 
 			xdotool key alt+o

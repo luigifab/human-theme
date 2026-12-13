@@ -2,9 +2,9 @@
 
 # Human theme
 
-This theme works with **GTK 2.24** *(with murrine/pixbuf)* & **GTK 3.24** & **GTK 4.8..4.24**, with or without compositor, with or without CSD windows, and with or without gtk3/4-classic. It also works with **Qt 4.8** & **Qt 5.15** & **Qt 6.9..6.12** & **Adwaita** & **Handy** & **Firefox 160**.
+This theme works with **GTK 2.24** *(with murrine/pixbuf)* & **GTK 3.24** & **GTK 4.8..4.24**, with or without a compositor, with or without CSD windows, and with or without gtk3/4-classic. It also works with **Qt 4.8** & **Qt 5.15** & **Qt 6.9..6.12** & **Adwaita** & **Handy** & **Firefox 162**.
 
-It is mainly intended for **MATE** desktop environment, it's not too bad with **Xfce**, it's experimental with **Cinnamon**.
+It is mainly intended for the **MATE** desktop environment, it's not too bad with **Xfce**, it's experimental with **Cinnamon**.
 
 ## Screenshots
 
@@ -119,7 +119,7 @@ Qt 6.9..6.12 RTL\
 [<img alt="Preview with Qt 6 - RTL - Blue variation - Main window with menu" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/qt6-rtl-blue-menu.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/qt6-rtl-blue-menu.png)
 [<img alt="Preview with Qt 6 - RTL - Green variation - Main window with menu" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/qt6-rtl-green-menu.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/qt6-rtl-green-menu.png)
 
-Firefox 160\
+Firefox 162\
 [<img alt="Preview with Firefox - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/firefox.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/firefox.png)
 [<img alt="Preview with Firefox - Orange variation - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/firefox-orange.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/firefox-orange.png)
 [<img alt="Preview with Firefox - Blue variation - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/firefox-blue.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/firefox-blue.png)
@@ -139,9 +139,9 @@ To meet the truth (not required, if you can't/won't, no worries, but the truth w
 - install gtk3-classic & gtk4-classic
 - use Pango 1.42- or 1.51+
 
-For **Debian Testing**, I provide a repository for [gtk3-classic](https://build.opensuse.org/package/show/home:luigifab/gtk3-classic) and for [gtk4-classic](https://build.opensuse.org/package/show/home:luigifab/gtk4-classic), it also includes [mate-notification 1.26](https://build.opensuse.org/package/show/home:luigifab/mate-notification) with a patch to customize notifications from theme. For **Ubuntu**, I provide a repository for [gtk3-classic & gtk4-classic](https://launchpad.net/~luigifab/+archive/ubuntu/gtk-classic).
+For **Debian Testing**, I provide a repository for [gtk3-classic](https://build.opensuse.org/package/show/home:luigifab/gtk3-classic) and for [gtk4-classic](https://build.opensuse.org/package/show/home:luigifab/gtk4-classic), it also includes [mate-notification 1.26](https://build.opensuse.org/package/show/home:luigifab/mate-notification) with a patch to customize notifications from the theme. For **Ubuntu**, I provide a repository for [gtk3-classic & gtk4-classic](https://launchpad.net/~luigifab/+archive/ubuntu/gtk-classic).
 
-The following packages no longer install the *metacity/marco* theme (ClearlooksRe), because it is provided by *marco* package.
+The following packages no longer install the *metacity/marco* theme (ClearlooksRe), because it is provided by the *marco* package.
 
 > The road is long, but the way is free — we always have a choice.
 
@@ -232,7 +232,7 @@ For **Xfce** desktop:
 * Go to: *Applications / Settings / Mouse and Touchpad*, or run: `xfce4-mouse-settings`\
   Then select the *DMZ White* theme from the last tab.
 * Go to: *panel preferences*\
-  Then set the panel height to 24px/22px (top/bottom), panel icons sizes to 16px or automatic.
+  Then set the panel height to 24px/22px (top/bottom), panel icon sizes to 16px or automatic.
 
 For **Cinnamon** desktop:
 * Go to: *Menu / Preferences / Themes*, or run: `cinnamon-settings themes`\
@@ -242,22 +242,22 @@ For **Cinnamon** desktop:
 * Go to: *Menu / Preferences / Fonts*, or run: `cinnamon-settings fonts`\
   Then update fonts.
 * Go to: *main menu preferences* and *panel preferences*\
-  Then set the panel height to 25px/23px, panel icons sizes to 16px, menu icons sizes to 22px 22px 32px.
+  Then set the panel height to 25px/23px, panel icon sizes to 16px, menu icon sizes to 22px 22px 32px.
 
 Fonts:
 * *DejaVu Sans Book*, 10
 * *DejaVu Sans Bold*, 10
 * *DejaVu Sans Mono Book*, 10
-* *Best shapes* or *Medium hinting* for fonts rendering (anti-aliasing)
+* *Best shapes* or *Medium hinting* for font rendering (anti-aliasing)
 
 Icons:
 * *gnome* or *mate*
 
 Cursors:
-* *DMZ white*, 24
+* *DMZ White*, 24
 
 Extra configuration for cursors:
-* Run `sudo update-alternatives --config x-cursor-theme` and select again *DMZ white*
+* Run `sudo update-alternatives --config x-cursor-theme` and select *DMZ White* again
 
 ## Software configuration
 
@@ -283,7 +283,7 @@ ln -s /usr/share/themes/Human/firefox/firefox.css userChrome.css
 * Open *about:config* and set *widget.gtk.overlay-scrollbars.enabled* to *false*
 * Open *about:config* and set *browser.theme.dark-private-windows* to *false*
 * Open *about:addons* and enable *System theme* in Themes
-* Restart Firefox and enjoy the truth lost from v46
+* Restart Firefox and enjoy the truth lost since v46
 
 Extra: open *about:keyboard* and enjoy!
 
@@ -316,7 +316,7 @@ sudo ln -s /usr/share/fontconfig/conf.avail/10-hinting-full.conf
 
 #### LibreOffice
 
-For the design of menu bar, see [bug 157708](https://bugs.documentfoundation.org/show_bug.cgi?id=157708).
+For the design of the menu bar, see [bug 157708](https://bugs.documentfoundation.org/show_bug.cgi?id=157708).
 
 #### GTK 3
 
@@ -348,7 +348,7 @@ You can run your program like this: `awf-qt4 -stylesheet /usr/share/themes/Human
 
 #### Qt 5 & 6
 
-Install GTK platform theme and [GlobalQSS](https://github.com/luigifab/globalqss) style plugin. But sadly, `box-shadow` and multiple `background` gradients are not supported, `border-radius` is not fully supported.
+Install the GTK platform theme and [GlobalQSS](https://github.com/luigifab/globalqss) style plugin. But sadly, `box-shadow` and multiple `background` gradients are not supported, `border-radius` is not fully supported.
 
 On Fedora with Qt 5, the GTK 3 platform theme *(qt5-qtbase-gui)* works better than on Debian *(qt5-gtk-platformtheme)*, but the fonts remain blurry, see [bug 2459509](https://bugzilla.redhat.com/show_bug.cgi?id=2459509). The same applies to openSUSE. To fix the problem, use a [fontconfig file](https://github.com/luigifab/awf-extended/blob/levelup/fonts.conf): `env FONTCONFIG_FILE=/.../fonts.conf awf-qt5`
 
@@ -359,9 +359,9 @@ Without GlobalQSS, you can run your program like this: `awf-qt5 -stylesheet /usr
 Unfortunately, the border cannot be removed, see [forum](https://forum.xfce.org/viewtopic.php?id=15112).\
 When a window is maximized, the window bottom border color is wrong and there is an offset of 1px.
 
-#### Windows shadow
+#### Window shadow
 
-With window compositor, the window/dialog/menu shadow can't be removed or configured.
+With a window compositor, the window/dialog/menu shadow can't be removed or configured.
 
 ## Customize
 
@@ -424,8 +424,8 @@ Run `colors.sh` to update colors. See also [technical information](https://githu
 
 ## Copyright
 
-- Current version: 3.3.0~nightly20261119
-- Compatibility: GTK 2.24 / 3.24 / 4.8..4.24, Qt 4.8 / 5.15 / 6.9..6.12, Adwaita, Handy, Firefox 152..160
+- Current version: 3.3.0~nightly20261213
+- Compatibility: GTK 2.24 / 3.24 / 4.8..4.24, Qt 4.8 / 5.15 / 6.9..6.12, Adwaita, Handy, Firefox 152..162
 - Links: [luigifab.fr](https://www.luigifab.fr/gtkqt/human-theme) - [github.com](https://github.com/luigifab/human-theme) - [mate-look.org](https://www.mate-look.org/p/1376363/) - [xfce-look.org](https://www.xfce-look.org/p/1376363/) - [ppa/dpa](https://launchpad.net/~luigifab/+archive/ubuntu/packages)
 
 This theme is provided under the terms of the **GNU GPLv3+** license.\
