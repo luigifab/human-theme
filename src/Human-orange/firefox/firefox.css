@@ -1,5 +1,5 @@
 /**
- * Copyright 2020-2026 | Fabrice Creuzot (luigifab) <code~luigifab~fr>
+ * Copyright 2020-2027 | Fabrice Creuzot (luigifab) <code~luigifab~fr>
  * https://github.com/luigifab/human-theme
  *
  * Forked from
@@ -20,20 +20,36 @@
  * but without any warranty, without even the implied warranty of
  * merchantability or fitness for a particular purpose. See the
  * GNU General Public License (GPL) for more details.
+ *
+ *
+ * How to inspect the Firefox interface (Browser Toolbox)
+ * 1. in about:config, set devtools.chrome.enabled and devtools.debugger.remote-enabled to true
+ *    (or in the developer tools settings: "Enable browser chrome and add-on debugging toolboxes" and "Enable remote debugging")
+ * 2. press Ctrl+Alt+Shift+I, then click OK in the confirmation dialog
+ *    (set devtools.debugger.prompt-connection to false to skip this dialog)
+ * 3. for menus and popups: in the toolbox menu (top right), check "Disable popup auto-hide",
+ *    then the menu stays open until Escape, and you can select it with the inspector
+ *    (this option is reset when the toolbox is closed)
+ *
+ * To switch the Firefox interface to RTL
+ *  document.documentElement.setAttribute("localedir", "rtl"); document.documentElement.style.direction = "rtl";
  */
 
-/* document.documentElement.setAttribute("localedir", "rtl"); document.documentElement.style.direction = "rtl"; */
 /* #PanelUI-button { display: none !important; } /* burger menu */
 #tab-preview-panel { display: none !important; } /* tabs tooltips */
 #pageActionButton { display: none !important; } /* page actions in address bar */
 #context-navigation, #context-sep-navigation { display: none !important; } /* context menu prev/next/reload */
 #profiles-menu { display: none !important; } /* Profiles menu */
+#alltabs-button { display: none !important; } /* All tabs button */
 menu.share-tab-url-item { display: none !important; } /* Share link menu in File menu */
 split-view-footer { display: none !important; } /* Split view bottom right menu */
 
 *,
 *:-moz-window-inactive {
 	--tab-min-height: 30px !important;
+	--tab-margin-block: 4px !important;                 /* v157+ */
+	--tab-background-color-selected: white !important;  /* v157+ */
+	--tab-border-radius: 8px !important;                /* v157+ */
 	--urlbar-min-height: 31px !important;
 	--urlbar-height: 31px !important;
 	--urlbar-container-height: 39px !important;
@@ -84,7 +100,7 @@ panel {
 /* --- menu & menu items --- */
 /* panel for the toolbar menus */
 /*      menu : main menu like File */
-/* menupopup : conainter for menuitems of a menu */
+/* menupopup : container for menuitems of a menu */
 /*  menuitem : like Open or Print */
 /*      menu : like Zoom */
 
@@ -124,9 +140,9 @@ menupopup > menuitem .menu-accel::before {
 menupopup > menuitem .menu-icon,
 menupopup > menu .menu-icon {
 	display: revert !important;
-	margin: 0 5px 0 -2px !important;
 	width: 16px !important;
 	height: 16px !important;
+	margin: 0 5px 0 -2px !important;
 }
 
 menupopup > menuseparator,
@@ -239,7 +255,16 @@ menupopup > menuitem[disabled] .menu-accel::before {
 	border-right: 1px solid #FFFFFF80 !important; /* @toolbar_separator_lite */
 }
 
-/* --- nav bar --- url bar & seach bar --- */
+#TabsToolbar tab-split-view-wrapper .tabbrowser-tab > .tab-stack {
+	border-inline-start-color: #CCC !important;
+}
+
+/* --- nav bar --- url bar & search bar --- */
+
+#urlbar-container #urlbar .urlbar-input-container .urlbar-input,
+#search-container #searchbar-new .urlbar-input {
+	line-height: inherit !important; /* v157+ */
+}
 
 #nav-bar {
 	border-top: 1px solid #CFC5BB !important; /* @toolbar_border_bot */
@@ -312,7 +337,7 @@ findbar {
 
 /* --- status bar --- */
 
-html:not([inFullscreen="true"]) #browser {
+html:not([inFullscreen="true"]):not([windowtype="Toolkit:PictureInPicture"]) #browser {
 	padding-bottom: 21px !important;
 	background: linear-gradient(to bottom,
 		/* @theme_bg */ #EFEBE7 calc(100% - 21px),
@@ -323,14 +348,14 @@ html:not([inFullscreen="true"]) #browser {
 		/* @theme_bg */ #EFEBE7 calc(100% - 19px)) !important;
 }
 
-html:not([inFullscreen="true"]) #statuspanel {
+html:not([inFullscreen="true"]) #statuspanel { /* v160+ */
 	display: block !important;
 	width: 100% !important;
 	max-width: 100% !important;
 	margin: 0 !important;
 	padding: 0 !important;
 	position: fixed !important;
-	bottom: -19px !important;
+	bottom: 2px !important; /* WARNING! 2px for Firefox 160+ else -19px */
 	left: 0 !important;
 	right: 0 !important;
 	visibility: visible !important;
@@ -339,6 +364,11 @@ html:not([inFullscreen="true"]) #statuspanel {
 	transition: none !important;
 	animation: none !important;
 	opacity: 1 !important;
+}
+
+html:not([inFullscreen="true"]) #statuspanel[type="defaultStatus"], /* v154+ */
+html:not([inFullscreen="true"]) #statuspanel[type="status"] {       /* v154+ */
+	bottom: -23px !important;
 }
 
 html:not([inFullscreen="true"]) #statuspanel label {
@@ -404,6 +434,7 @@ menupopup > menuitem[type="radio"][checked]:hover:not([disabled]) .menu-icon {
 #browser .browserSidebarContainer .browserContainer {
 	border-radius: 0 !important;
 	outline: 0 !important;
+	border-block-start: none !important; /* v157+ */
 }
 
 /* --- icons --- */

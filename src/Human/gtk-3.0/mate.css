@@ -1,5 +1,5 @@
 /**
- * Copyright 2020-2026 | Fabrice Creuzot (luigifab) <code~luigifab~fr>
+ * Copyright 2020-2027 | Fabrice Creuzot (luigifab) <code~luigifab~fr>
  * https://github.com/luigifab/human-theme
  *
  * Forked from
@@ -68,7 +68,7 @@ menuitem check { border:1px solid red; background:orange; } */
 		-11px -11px @theme_bg, /* top left */
 		 11px -11px @theme_bg, /* top right */
 		 11px  11px @theme_bg, /* bottom right */
-		-11px  11px @theme_bg;  /* bottom left */
+		-11px  11px @theme_bg; /* bottom left */
 }
 
 /* --- marco tabwin alttab alt-tab osd v? --- */
@@ -93,7 +93,7 @@ frame.mate-tabwin > border {
 .mate-panel-menu-bar .mate-panel-button {
 	margin: 0;
 	padding: 0;
-	color: @theme_fg; /* mainly for mate keyboard layout indicator applet, but apply almost everywhere */
+	color: @theme_fg; /* mainly for mate keyboard layout indicator applet, but applies almost everywhere */
 	border: 0;
 	border-radius: 0;
 	background: @theme_bg;
@@ -237,8 +237,8 @@ window.brisk-menu list.apps-list row:selected:focus button {
 }
 
 .mate-panel-menu-bar.bottom menubar > menuitem:hover {
-	border-bottom-color: @menuitem_hover_border; /* reset */
 	border-top-color: @menuitem_hover_border_bottom;
+	border-bottom-color: @menuitem_hover_border; /* reset */
 }
 
 .mate-panel-menu-bar.left menubar > menuitem:hover {
@@ -332,8 +332,8 @@ window.brisk-menu list.apps-list row:selected:focus button {
 
 .mate-panel-menu-bar #clock-applet-button:focus:not(:checked),
 .mate-panel-menu-bar #clock-applet-button:active:hover:not(:checked) {
-	border: inherit;
 	color: inherit;
+	border: inherit;
 	background: transparent;
 }
 
@@ -578,8 +578,8 @@ window.brisk-menu list.apps-list row:selected:focus button {
 }
 
 .mate-panel-menu-bar .mate-menu image {
-	min-width: 22px;
 	margin: 0 -5px;
+	min-width: 22px;
 }
 
 .mate-panel-menu-bar .mate-menu:dir(ltr) label {
@@ -688,7 +688,7 @@ window.brisk-menu list.apps-list row:selected:focus button {
 }
 
 /* --- brisk menu applet --- */
-/* @see https://github.com/getsolus/brisk-menu (abandonned) */
+/* @see https://github.com/getsolus/brisk-menu (abandoned) */
 
 .mate-panel-menu-bar .brisk-button {
 	padding: 0;
@@ -700,13 +700,13 @@ window.brisk-menu list.apps-list row:selected:focus button {
 }
 
 .mate-panel-menu-bar .brisk-button:dir(ltr) image {
-	min-width: 22px;
 	margin-right: -4px;
+	min-width: 22px;
 }
 
 .mate-panel-menu-bar .brisk-button:dir(rtl) image {
-	min-width: 22px;
 	margin: 0 -4px 0 -1px;
+	min-width: 22px;
 }
 
 .mate-panel-menu-bar .brisk-button:dir(ltr) label {

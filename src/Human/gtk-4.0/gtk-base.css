@@ -1,5 +1,5 @@
 /**
- * Copyright 2020-2026 | Fabrice Creuzot (luigifab) <code~luigifab~fr>
+ * Copyright 2020-2027 | Fabrice Creuzot (luigifab) <code~luigifab~fr>
  * https://github.com/luigifab/human-theme
  *
  * Forked from
@@ -62,6 +62,13 @@ link,
 label > link {
 	text-decoration: underline;
 	color: @theme_link;
+}
+
+link:visited,
+.link:visited,
+.link:visited > label,
+label > link:visited {
+	color: @theme_visited_link;
 }
 
 selection,
@@ -168,9 +175,12 @@ sort-indicator.ascending {
 /* --- separator --- */
 
 separator.vertical {
+	/* for cairo renderer, min-width + background */
+	min-width: 1px;
 	margin-bottom: 1px;
 	border-left: 1px solid @content_separator_dark;
-	border-right: 1px solid @content_separator_lite;
+	/* border-right: 1px solid @content_separator_lite; */
+	background: @content_separator_lite;
 }
 
 separator.horizontal {
@@ -665,12 +675,12 @@ button:checked:active:focus:hover {
 			@button_active_glaze_shadow_edge,
 			@button_active_glaze_shadow 2px,
 			alpha(@button_active_glaze_shadow, 0) 4px,
-			@null 4px, @null),
+			transparent 4px, transparent),
 		linear-gradient(to bottom,
 			@button_active_glaze_shadow_edge,
 			@button_active_glaze_shadow 2px,
 			alpha(@button_active_glaze_shadow, 0) 4px,
-			@null 4px, @null),
+			transparent 4px, transparent),
 		linear-gradient(to bottom,
 			@button_active_glaze_top,
 			@button_active_glaze_mida 49%,
@@ -687,12 +697,12 @@ button:checked:hover {
 			alpha(@button_active_glaze_shadow_edge, 0.3),
 			alpha(@button_active_glaze_shadow, 0.3) 3px,
 			alpha(@button_active_glaze_shadow, 0) 5px,
-			@null 5px, @null),
+			transparent 5px, transparent),
 		linear-gradient(to bottom,
 			alpha(@button_active_glaze_shadow_edge, 0.3),
 			alpha(@button_active_glaze_shadow, 0.3) 3px,
 			alpha(@button_active_glaze_shadow, 0) 5px,
-			@null 5px, @null),
+			transparent 5px, transparent),
 		linear-gradient(to bottom,
 			@button_hover_glaze_top,
 			@button_hover_glaze_mida 49%,
@@ -711,12 +721,12 @@ button:checked:hover:focus {
 			alpha(@button_active_glaze_shadow_edge, 0.3),
 			alpha(@button_active_glaze_shadow, 0.3) 3px,
 			alpha(@button_active_glaze_shadow, 0) 5px,
-			@null 5px, @null),
+			transparent 5px, transparent),
 		linear-gradient(to bottom,
 			alpha(@button_active_glaze_shadow_edge, 0.3),
 			alpha(@button_active_glaze_shadow, 0.3) 3px,
 			alpha(@button_active_glaze_shadow, 0) 5px,
-			@null 5px, @null),
+			transparent 5px, transparent),
 		linear-gradient(to bottom,
 			@button_hover_glaze_top,
 			@button_hover_glaze_mida 49%,
@@ -744,12 +754,12 @@ box.primary-toolbar button.toggle:checked:disabled {
 			@button_active_glaze_shadow_edge,
 			@button_active_glaze_shadow 2px,
 			alpha(@button_active_glaze_shadow, 0) 4px,
-			@null 4px, @null),
+			transparent 4px, transparent),
 		linear-gradient(to bottom,
 			@button_active_glaze_shadow_edge,
 			@button_active_glaze_shadow 2px,
 			alpha(@button_active_glaze_shadow, 0) 4px,
-			@null 4px, @null),
+			transparent 4px, transparent),
 		linear-gradient(to bottom,
 			@button_active_glaze_top,
 			@button_active_glaze_mida 49%,
@@ -796,12 +806,12 @@ box.primary-toolbar button:focus:active:hover {
 			@button_active_glaze_shadow_edge,
 			@button_active_glaze_shadow 2px,
 			alpha(@button_active_glaze_shadow, 0) 4px,
-			@null 4px, @null),
+			transparent 4px, transparent),
 		linear-gradient(to bottom,
 			@button_active_glaze_shadow_edge,
 			@button_active_glaze_shadow 2px,
 			alpha(@button_active_glaze_shadow, 0) 4px,
-			@null 4px, @null),
+			transparent 4px, transparent),
 		linear-gradient(to bottom,
 			@button_active_glaze_top,
 			@button_active_glaze_mida 49%,
@@ -842,8 +852,11 @@ box.primary-toolbar:dir(rtl) {
 box.toolbar > separator,
 box.primary-toolbar > separator {
 	margin: 7px 5px 8px;
+	/* for cairo renderer, min-width + background */
+	min-width: 1px;
 	border-left: 1px solid @toolbar_separator_dark;
-	border-right: 1px solid @toolbar_separator_lite;
+	/* border-right: 1px solid @toolbar_separator_lite; */
+	background: @toolbar_separator_lite;
 }
 
 /* --- menu bar --- */
@@ -862,7 +875,7 @@ menubar item {
 }
 
 menubar:focus-within item:selected {
-	/* it's a feature: the :hover state also apply :focus and :selected states */
+	/* it's a feature: the :hover state also applies :focus and :selected states */
 	/* the :focus-within to apply item design only after click on it */
 	color: @menuitem_hover;
 	border-color: @menuitem_hover_border;
@@ -880,7 +893,7 @@ menubar:focus-within item:selected {
 
 menubar:focus-within item:selected:focus,
 menubar:focus-within item:selected:focus:hover {
-	/* here we are reverting previous design when user :hover the menu item without focusing on another element */
+	/* here we are reverting previous design when the user hovers the menu item without focusing on another element */
 	color: @theme_fg;
 	border-color: transparent;
 	background: transparent;
@@ -928,7 +941,6 @@ popover popover contents {
 
 popover button.flat,
 popover button.flat:active,
-popover button.flat,
 popover modelbutton {
 	padding: 1px 0 2px;
 	border: 1px solid transparent;
@@ -1260,8 +1272,8 @@ expander-widget scrollbar.vertical:dir(rtl) {
 }
 
 treeview ~ scrollbar.horizontal {
-	border-top: 1px solid @main_border;
 	margin: -3px 2px -1px -1px;
+	border-top: 1px solid @main_border;
 	background-color: @theme_bg;
 }
 
@@ -1301,9 +1313,9 @@ expander-widget title label {
 }
 
 expander-widget expander {
+	margin: 0;
 	min-width: 20px;
 	min-height: 20px;
-	margin: 0;
 	background-repeat: no-repeat;
 	background-size: 16px;
 	-gtk-icon-source: none;
@@ -1331,29 +1343,36 @@ expander-widget expander:dir(rtl):checked {
 
 /* --- info bar --- */
 
+banner revealer,
 infobar revealer {
 	padding: 4px 7px;
 	min-height: 23px;
 }
 
+banner,
+banner.info,
+infobar,
 infobar.info {
 	color: @infobar_fg;
 	border: 1px solid @infobar_border;
 	background: linear-gradient(to bottom, @infobar_bg_top, @infobar_bg_bot);
 }
 
+banner.question,
 infobar.question {
 	color: @questionbar_fg;
 	border: 1px solid @questionbar_border;
 	background: linear-gradient(to bottom, @questionbar_bg_top, @questionbar_bg_bot);
 }
 
+banner.warning,
 infobar.warning {
 	color: @warningbar_fg;
 	border: 1px solid @warningbar_border;
 	background: linear-gradient(to bottom, @warningbar_bg_top, @warningbar_bg_bot);
 }
 
+banner.error,
 infobar.error {
 	color: @errorbar_fg;
 	border: 1px solid @errorbar_border;
@@ -1411,7 +1430,6 @@ calendar header button.image-button:active {
 calendar .day-number {
 	padding: 2px 0;
 	color: @theme_text;
-	border-left: 2px solid @theme_base;
 	border-left: 2px solid @theme_base;
 	background-color: @theme_base;
 }
@@ -1508,4 +1526,81 @@ calendar .other-month {
 
 .background.dialog:not(.filechooser) filechooser #pathbarbox {
 	background-color: @theme_bg;
+}
+
+/* --- about dialog --- */
+
+window.aboutdialog > box {
+	padding: 2px 2px 11px;
+}
+
+window.aboutdialog label.link + label /* copyright names and dates */,
+window.aboutdialog scrolledwindow grid label /* credits */ {
+	line-height: 14px;
+	font-size: 13.333333px;
+}
+
+window.aboutdialog scrolledwindow viewport {
+	border: 0;
+}
+
+window.aboutdialog scrolledwindow textview {
+	padding: 0 10px;
+}
+
+dialog.about.floating .main-page .icon-dropshadow {
+	margin-top: 10px;
+}
+
+dialog.about.floating .main-page .title-1 {
+	margin: 12px 0;
+	font-weight: bold;
+}
+
+dialog.about.floating .main-page .app-version {
+	margin: 8px 0 12px;
+}
+
+/* --- adwaita dialog --- */
+/* the main window (window dialog-host) */
+/*  window dialog-host (widget) (widget) toolbarview : all things of the window */
+/*  window dialog-host (widget) (widget) toolbarview revealer.top-bar    : headerbar and menubar and toolbars of the window */
+/*  window dialog-host (widget) (widget) toolbarview revealer.bottom-bar : statusbar of the window */
+/*  window dialog-host (widget) (widget) toolbarview something           : content of the window */
+/* the dialog window (window dialog-host dialog) */
+/*  window dialog-host  dialog  (widget) floating-sheet dimming */
+/*  window dialog-host  dialog  (widget) floating-sheet sheet navigation-view */
+/*  window dialog-host  dialog  (widget) floating-sheet sheet navigation-view toolbarview : all things of the dialog */
+
+scrolledwindow.scrolled-toolbar,
+scrolledwindow.scrolled-toolbar > viewport,
+scrolledwindow.scrolled-menubar,
+scrolledwindow.scrolled-menubar > viewport { border: 0; }
+
+window.background dialog-host floating-sheet dimming { opacity: 0.4; background: gray; }
+
+/* adwaita main window */
+window.background:not(.maximized) adaptive-preview,
+window.background:not(.maximized) dialog-host { margin: -3px -3px 0; min-width: 6px; min-height: 3px; }
+window.background:not(.maximized) dialog-host > * > * > toolbarview headerbar { margin: 0 -4px; }
+window.background:not(.maximized) dialog-host > * > * > toolbarview > * { padding-left: 3px; padding-right: 3px; }
+
+window.background dialog-host > * > * > toolbarview > scrolledwindow,
+window.background dialog-host > * > * > toolbarview > scrolledwindow > viewport { border: 0; }
+
+/* adwaita dialog */
+window.background dialog-host dialog floating-sheet sheet .body-scrolled-window { border: 0; }
+window.background dialog-host dialog floating-sheet sheet .body-scrolled-window .heading-bin { margin: 0; }
+window.background dialog-host dialog floating-sheet sheet .body-scrolled-window .heading-bin label { margin: 1px 0 -1px; font-weight: bold; }
+window.background dialog-host dialog floating-sheet sheet .response-area { padding: 5px 10px 10px; }
+/* adwaita alertdialog */
+window.background.maximized dialog-host dialog floating-sheet sheet revealer.top-bar headerbar { margin: -3px -4px 3px; }
+
+/* adwaita dialog content */
+window.background dialog floating-sheet scrolledwindow.main-page,
+window.background dialog floating-sheet scrolledwindow.main-page > viewport,
+window.background dialog floating-sheet scrolledwindow.subpage,
+window.background dialog floating-sheet scrolledwindow.subpage > viewport,
+window.background dialog floating-sheet scrolledwindow.body-scrolled-window > viewport {
+	border: 0;
 }

@@ -1,8 +1,8 @@
 # Human theme
 
-This theme works with **GTK 2.24** *(with murrine/pixbuf)* & **GTK 3.24** & **GTK 4.8..4.23**, with or without compositor, with or without CSD windows, and with or without gtk3/4-classic. It works also with **Qt 5.15** & **Qt 6.0..6.11** & **Firefox 152**.
+This theme works with **GTK 2.24** *(with murrine/pixbuf)* & **GTK 3.24** & **GTK 4.8..4.24**, with or without a compositor, with or without CSD windows, and with or without gtk3/4-classic. It also works with **Qt 4.8** & **Qt 5.15** & **Qt 6.9..6.12** & **Adwaita** & **Handy** & **Firefox 162**.
 
-It is mainly intended for **MATE** desktop environment, it's not too bad with **Xfce**, it's experimental with **Cinnamon**.
+It is mainly intended for the **MATE** desktop environment, it's not too bad with **Xfce**, it's experimental with **Cinnamon**.
 
 ## Screenshots
 
@@ -26,7 +26,7 @@ GTK 2.24 RTL (Pango 1.58)\
 [<img alt="Preview with GTK 2 - RTL - Blue variation - Main window with menu" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/gtk2-rtl-blue-menu.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/gtk2-rtl-blue-menu.png)
 [<img alt="Preview with GTK 2 - RTL - Green variation - Main window with menu" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/gtk2-rtl-green-menu.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/gtk2-rtl-green-menu.png)
 
-**GTK 3.24-classic (Pango 1.58)**\
+**GTK 3.24-classic** (with or without Handy 1.0..1.8, Pango 1.58)\
 [<img alt="Preview with GTK 3 - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/gtk3.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/gtk3.png)
 [<img alt="Preview with GTK 3 - Orange variation - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/gtk3-orange.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/gtk3-orange.png)
 [<img alt="Preview with GTK 3 - Blue variation - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/gtk3-blue.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/gtk3-blue.png)
@@ -44,7 +44,7 @@ GTK 2.24 RTL (Pango 1.58)\
 [<img alt="Preview with GTK 3 - Blue variation - CSD main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/gtk3-csd-blue.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/gtk3-csd-blue.png)
 [<img alt="Preview with GTK 3 - Green variation - CSD main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/gtk3-csd-green.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/gtk3-csd-green.png)
 
-GTK 3.24-classic RTL (Pango 1.58)\
+GTK 3.24-classic RTL (with or without Handy 1.0..1.8, Pango 1.58)\
 [<img alt="Preview with GTK 3 - RTL - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/gtk3-rtl.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/gtk3-rtl.png)
 [<img alt="Preview with GTK 3 - RTL - Orange variation - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/gtk3-rtl-orange.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/gtk3-rtl-orange.png)
 [<img alt="Preview with GTK 3 - RTL - Blue variation - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/gtk3-rtl-blue.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/gtk3-rtl-blue.png)
@@ -54,7 +54,7 @@ GTK 3.24-classic RTL (Pango 1.58)\
 [<img alt="Preview with GTK 3 - RTL - Blue variation - Main window with menu" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/gtk3-rtl-blue-menu.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/gtk3-rtl-blue-menu.png)
 [<img alt="Preview with GTK 3 - RTL - Green variation - Main window with menu" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/gtk3-rtl-green-menu.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/gtk3-rtl-green-menu.png)
 
-GTK 4.8..4.23-classic (Pango 1.58)\
+GTK 4.8..4.24-classic (with or without Adwaita 1.7..1.10, Pango 1.58)\
 [<img alt="Preview with GTK 4 - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/gtk4.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/gtk4.png)
 [<img alt="Preview with GTK 4 - Orange variation - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/gtk4-orange.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/gtk4-orange.png)
 [<img alt="Preview with GTK 4 - Blue variation - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/gtk4-blue.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/gtk4-blue.png)
@@ -64,7 +64,7 @@ GTK 4.8..4.23-classic (Pango 1.58)\
 [<img alt="Preview with GTK 4 - Blue variation - Main window with menu" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/gtk4-blue-menu.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/gtk4-blue-menu.png)
 [<img alt="Preview with GTK 4 - Green variation - Main window with menu" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/gtk4-green-menu.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/gtk4-green-menu.png)
 
-GTK 4.8..4.23-classic RTL (Pango 1.58)\
+GTK 4.8..4.24-classic RTL (with or without Adwaita 1.7..1.10, Pango 1.58)\
 [<img alt="Preview with GTK 4 - RTL - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/gtk4-rtl.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/gtk4-rtl.png)
 [<img alt="Preview with GTK 4 - RTL - Orange variation - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/gtk4-rtl-orange.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/gtk4-rtl-orange.png)
 [<img alt="Preview with GTK 4 - RTL - Blue variation - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/gtk4-rtl-blue.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/gtk4-rtl-blue.png)
@@ -74,8 +74,15 @@ GTK 4.8..4.23-classic RTL (Pango 1.58)\
 [<img alt="Preview with GTK 4 - RTL - Blue variation - Main window with menu" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/gtk4-rtl-blue-menu.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/gtk4-rtl-blue-menu.png)
 [<img alt="Preview with GTK 4 - RTL - Green variation - Main window with menu" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/gtk4-rtl-green-menu.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/gtk4-rtl-green-menu.png)
 
-GTK 5.0\
-*GtkWindow will likely be deprecated... lol*
+Qt 4.8\
+[<img alt="Preview with Qt 4 - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/qt4.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/qt4.png)
+[<img alt="Preview with Qt 4 - Orange variation - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/qt4-orange.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/qt4-orange.png)
+[<img alt="Preview with Qt 4 - Blue variation - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/qt4-blue.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/qt4-blue.png)
+[<img alt="Preview with Qt 4 - Green variation - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/qt4-green.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/qt4-green.png)\
+[<img alt="Preview with Qt 4 - Main window with menu" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/qt4-menu.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/qt4-menu.png)
+[<img alt="Preview with Qt 4 - Orange variation - Main window with menu" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/qt4-orange-menu.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/qt4-orange-menu.png)
+[<img alt="Preview with Qt 4 - Blue variation - Main window with menu" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/qt4-blue-menu.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/qt4-blue-menu.png)
+[<img alt="Preview with Qt 4 - Green variation - Main window with menu" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/qt4-green-menu.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/qt4-green-menu.png)
 
 Qt 5.15\
 [<img alt="Preview with Qt 5 - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/qt5.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/qt5.png)
@@ -97,7 +104,7 @@ Qt 5.15 RTL\
 [<img alt="Preview with Qt 5 - RTL - Blue variation - Main window with menu" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/qt5-rtl-blue-menu.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/qt5-rtl-blue-menu.png)
 [<img alt="Preview with Qt 5 - RTL - Green variation - Main window with menu" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/qt5-rtl-green-menu.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/qt5-rtl-green-menu.png)
 
-Qt 6.10\
+Qt 6.9..6.12\
 [<img alt="Preview with Qt 6 - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/qt6.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/qt6.png)
 [<img alt="Preview with Qt 6 - Orange variation - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/qt6-orange.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/qt6-orange.png)
 [<img alt="Preview with Qt 6 - Blue variation - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/qt6-blue.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/qt6-blue.png)
@@ -107,7 +114,7 @@ Qt 6.10\
 [<img alt="Preview with Qt 6 - Blue variation - Main window with menu" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/qt6-blue-menu.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/qt6-blue-menu.png)
 [<img alt="Preview with Qt 6 - Green variation - Main window with menu" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/qt6-green-menu.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/qt6-green-menu.png)
 
-Qt 6.10 RTL\
+Qt 6.9..6.12 RTL\
 [<img alt="Preview with Qt 6 - RTL - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/qt6-rtl.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/qt6-rtl.png)
 [<img alt="Preview with Qt 6 - RTL - Orange variation - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/qt6-rtl-orange.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/qt6-rtl-orange.png)
 [<img alt="Preview with Qt 6 - RTL - Blue variation - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/qt6-rtl-blue.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/qt6-rtl-blue.png)
@@ -117,7 +124,7 @@ Qt 6.10 RTL\
 [<img alt="Preview with Qt 6 - RTL - Blue variation - Main window with menu" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/qt6-rtl-blue-menu.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/qt6-rtl-blue-menu.png)
 [<img alt="Preview with Qt 6 - RTL - Green variation - Main window with menu" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/qt6-rtl-green-menu.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/qt6-rtl-green-menu.png)
 
-Firefox 152\
+Firefox 162\
 [<img alt="Preview with Firefox - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/firefox.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/firefox.png)
 [<img alt="Preview with Firefox - Orange variation - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/firefox-orange.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/firefox-orange.png)
 [<img alt="Preview with Firefox - Blue variation - Main window" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/firefox-blue.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/firefox-blue.png)
@@ -127,7 +134,7 @@ Firefox 152\
 [<img alt="Preview with Firefox - Blue variation - Main window with menu" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/firefox-blue-menu.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/firefox-blue-menu.png)
 [<img alt="Preview with Firefox - Green variation - Main window with menu" src="https://raw.githubusercontent.com/luigifab/human-theme/master/images/thumbs/firefox-green-menu.png" width="200" />](https://raw.githubusercontent.com/luigifab/human-theme/master/images/firefox-green-menu.png)
 
-Program used for the screenshots is available [here](https://github.com/luigifab/awf-extended), to see that the classic desktop environment is still alive.
+The program used for the screenshots (96 DPI) is available [here](https://github.com/luigifab/awf-extended).
 
 ## Installation
 
@@ -137,9 +144,9 @@ To meet the truth (not required, if you can't/won't, no worries, but the truth w
 - install gtk3-classic & gtk4-classic
 - use Pango 1.42- or 1.51+
 
-For **Debian Testing**, I provide a repository for [gtk3-classic](https://build.opensuse.org/package/show/home:luigifab/gtk3-classic) and for [gtk4-classic](https://build.opensuse.org/package/show/home:luigifab/gtk4-classic), it also includes [mate-notification 1.26](https://build.opensuse.org/package/show/home:luigifab/mate-notification) with a patch to customize notifications from theme. For **Ubuntu**, I provide a repository for [gtk3-classic & gtk4-classic](https://launchpad.net/~luigifab/+archive/ubuntu/gtk-classic).
+For **Debian Testing**, I provide a repository for [gtk3-classic](https://build.opensuse.org/package/show/home:luigifab/gtk3-classic) and for [gtk4-classic](https://build.opensuse.org/package/show/home:luigifab/gtk4-classic), it also includes [mate-notification 1.26](https://build.opensuse.org/package/show/home:luigifab/mate-notification) with a patch to customize notifications from the theme. For **Ubuntu**, I provide a repository for [gtk3-classic & gtk4-classic](https://launchpad.net/~luigifab/+archive/ubuntu/gtk-classic).
 
-The following packages no longer install the *metacity/marco* theme (ClearlooksRe), because it is provided by *marco* package.
+The following packages no longer install the *metacity/marco* theme (ClearlooksRe), because it is provided by the *marco* package.
 
 > The road is long, but the way is free — we always have a choice.
 
@@ -154,17 +161,7 @@ Replace `apt` with your package manager, or use a graphical interface.
 
 * Run:
 ```bash
-# PPA: https://launchpad.net/~luigifab/+archive/ubuntu/packages
-# from Debian 12 you can use noble/questing (unix.stackexchange.com/a/669008/364800)
-#     Debian: focal for 10/buster, jammy for 11/bullseye, noble for 12/bookworm,
-#              plucky for 13/trixie, questing for 14/forky and 15/duke
-#     Devuan: focal for 3/beowulf, jammy for 4/chimaera, noble for 5/daedalus,
-#              plucky for 6/excalibur, questing for 7/freia and 8/gryphon and ceres
-# Linux Mint: focal for 20.x and 4/debbie, jammy for 21.x and 5/elsie,
-#              noble for 22.x and 6/faye, plucky for 7/gigi
-#   MX Linux: focal for 19.x, jammy for 21.x, noble for 23.x, questing for 25.x
-#   Trisquel: focal for nabia, jammy for aramo
-# Kali Linux: questing
+# https://launchpad.net/~luigifab/+archive/ubuntu/packages
 
 sudo add-apt-repository ppa:luigifab/packages
 sudo apt update
@@ -186,7 +183,7 @@ sudo apt update
 sudo apt install human-theme-gtk
 
 # ... and for full installation
-sudo apt install gnome-icon-theme dmz-cursor-theme gtk2-engines-murrine gtk2-engines-pixbuf qt5-gtk-platformtheme qt5-style-globalqss qt6-gtk-platformtheme qt6-style-globalqss qt6-svg-plugins
+sudo apt install gnome-icon-theme dmz-cursor-theme gtk2-engines-murrine gtk2-engines-pixbuf qt5-gtk-platformtheme qt5-style-globalqss libqt5svg5 qt6-gtk-platformtheme qt6-style-globalqss qt6-svg-plugins
 
 # sha256sum /etc/apt/trusted.gpg.d/luigifab.gpg
 578c89a677048e38007462d543686b53587efba9f93814601169253c45ff9213
@@ -200,8 +197,8 @@ pub   rsa4096 2020-10-31 [SC]
 #### Manual installation
 
 * Download the archive and extract its subdirectories into `~/.themes/`
-* Configure font rendering and GTK, by adding the following to `/etc/environment` ([details](data/profile.sh)):
-```
+* Configure font rendering and GTK by adding the following to `/etc/environment` ([details](data/profile.sh)):
+```ini
 FREETYPE_PROPERTIES="truetype:interpreter-version=35"
 GTK_OVERLAY_SCROLLING=0
 GTK_BACKDROP=1
@@ -212,10 +209,10 @@ GTK_PROGRESS_TEXT_INSIDE=1
 GTK_TREEVIEW_LINES=0
 GTK_ENLARGE_SCROLLBAR=1
 ```
-* For icons and cursors themes install: `gnome-icon-theme` or `mate-icon-theme` **+** `dmz-cursor-theme`
+* For icon and cursor themes install: `gnome-icon-theme` or `mate-icon-theme` **+** `dmz-cursor-theme`
 * For GTK 2 programs install: `gtk2-engines-murrine` or `gtk2-engine-murrine` or `gtk2-murrine-engine` or `gtk-murrine-engine` or `gtk-engine-murrine` or `murrine` or similar **+** `gtk2-engines-pixbuf` or `gtk2-engine-pixbuf` or `gtk2-pixbuf-engine` or `gtk-pixbuf-engine` or similar
-* For Qt 5 programs install: `qt5-gtk-platformtheme` or `qt5-qtbase-gui` or similar **+** `qt5-style-globalqss` or `qt5-globalqss` **+** `qt5-svg-plugins` or `qt5-qtsvg` or similar
-* For Qt 6 programs install: `qt6-gtk-platformtheme` or `qt6-qtbase-gui` or similar **+** `qt6-style-globalqss` or `qt6-globalqss` **+** `qt6-svg-plugins` or `qt6-qtsvg` or similar
+* For Qt 5 programs install: `qt5-gtk-platformtheme` or `qt5-qtbase-gui` or similar **+** `qt5-style-globalqss` or `qt5-globalqss` **+** `qt5-svg-plugins` or `qt5-qtsvg` or `libQt5Svg5` or similar
+* For Qt 6 programs install: `qt6-gtk-platformtheme` or `qt6-qtbase-gui` or similar **+** `qt6-style-globalqss` or `qt6-globalqss` **+** `qt6-svg-plugins` or `qt6-qtsvg` or `libQt6Svg6` or similar
 * Restart your session
 
 ## Desktop configuration
@@ -224,11 +221,11 @@ For **MATE** desktop:
 * Go to: *System / Preferences / Appearance*, or run: `mate-appearance-properties`\
   Then select the *Human* theme and update fonts.
 * Go to: *System / Preferences / Windows*, or run: `mate-window-properties`\
-  Then disable software compositing from last tab (or enable it, as you want).
+  Then disable software compositing from the last tab (or enable it, as you want).
 * Go to: *System / Preferences / Notifications*, or run: `mate-notification-properties`\
   Then select the *Coco* or *Default* theme.
 * Go to: *panel preferences*\
-  Then set panel height to 25px/23px (top/bottom).
+  Then set the panel height to 25px/23px (top/bottom).
 
 For **Xfce** desktop:
 * Go to: *Applications / Settings / Appearance*, or run: `xfce4-appearance-settings`\
@@ -236,40 +233,40 @@ For **Xfce** desktop:
 * Go to: *Applications / Settings / Window Manager*, or run: `xfwm4-settings`\
   Then select the *Human* theme and update fonts.
 * Go to: *Applications / Settings / Window Manager Tweaks*, or run: `xfwm4-tweaks-settings`\
-  Then disable software compositing from last tab (or enable it, as you want).
+  Then disable software compositing from the last tab (or enable it, as you want).
 * Go to: *Applications / Settings / Mouse and Touchpad*, or run: `xfce4-mouse-settings`\
-  Then select the *DMZ White* theme from last tab.
+  Then select the *DMZ White* theme from the last tab.
 * Go to: *panel preferences*\
-  Then set panel height to 24px/22px (top/bottom), panel icons sizes to 16px or automatic.
+  Then set the panel height to 24px/22px (top/bottom), panel icon sizes to 16px or automatic.
 
 For **Cinnamon** desktop:
 * Go to: *Menu / Preferences / Themes*, or run: `cinnamon-settings themes`\
   Click on *Advanced settings*,\
   Then select the *Human* theme for applications and desktop,\
-  And select the *DMZ White* theme for mouse.
+  And select the *DMZ White* theme for the mouse.
 * Go to: *Menu / Preferences / Fonts*, or run: `cinnamon-settings fonts`\
   Then update fonts.
 * Go to: *main menu preferences* and *panel preferences*\
-  Then set panel height to 25px/23px, panel icons sizes to 16px, menu icons sizes to 22px 22px 32px.
+  Then set the panel height to 25px/23px, panel icon sizes to 16px, menu icon sizes to 22px 22px 32px.
 
 Fonts:
 * *DejaVu Sans Book*, 10
 * *DejaVu Sans Bold*, 10
 * *DejaVu Sans Mono Book*, 10
-* *Best shapes* or *Medium hinting* for fonts rendering (anti-aliasing)
+* *Best shapes* or *Medium hinting* for font rendering (anti-aliasing)
 
 Icons:
 * *gnome* or *mate*
 
 Cursors:
-* *DMZ white*, 24
+* *DMZ White*, 24
 
 Extra configuration for cursors:
-* Run `sudo update-alternatives --config x-cursor-theme` and select again *DMZ white*
+* Run `sudo update-alternatives --config x-cursor-theme` and select *DMZ White* again
 
 ## Software configuration
 
-If you installed the theme manually, replace `/usr/share/themes/` by `~/.themes/`.
+If you installed the theme manually, replace `/usr/share/themes/` with `~/.themes/`.
 
 #### Firefox
 
@@ -291,11 +288,11 @@ ln -s /usr/share/themes/Human/firefox/firefox.css userChrome.css
 * Open *about:config* and set *widget.gtk.overlay-scrollbars.enabled* to *false*
 * Open *about:config* and set *browser.theme.dark-private-windows* to *false*
 * Open *about:addons* and enable *System theme* in Themes
-* Restart Firefox and enjoy the truth lost from v46
+* Restart Firefox and enjoy the truth lost since v46
 
 Extra: open *about:keyboard* and enjoy!
 
-#### Gimp
+#### GIMP
 
 Add the *Human* theme:
 
@@ -305,13 +302,13 @@ mkdir -p Human && cd Human/
 ln -s /usr/share/themes/Human/gimp/gimp.css .
 ```
 
-Then set *Human* theme in Gimp/Edit/Preferences/Interface/Theme.
+Then set the *Human* theme in GIMP/Edit/Preferences/Interface/Theme.
 
 ## Known issues
 
 #### MATE
 
-If some characters are wider than others (for example clock applet versus classic main menu applet), this may be due to the **DPI** value in *mate-appearance-properties* (go to the *Fonts* tab, then *Details*). If you're using automatic detection, disable it. To solve the problem, press the *minus* button then the *plus* button above, see [bug 1475](https://github.com/mate-desktop/mate-panel/issues/1475#issuecomment-3037154225).
+If some characters are wider than others (for example the clock applet versus the classic main menu applet), this may be due to the **DPI** value in *mate-appearance-properties* (go to the *Fonts* tab, then *Details*). If you're using automatic detection, disable it. To solve the problem, press the *minus* button then the *plus* button above, see [bug 1475](https://github.com/mate-desktop/mate-panel/issues/1475#issuecomment-3037154225).
 
 #### Firefox/Thunderbird/Chromium
 
@@ -324,7 +321,7 @@ sudo ln -s /usr/share/fontconfig/conf.avail/10-hinting-full.conf
 
 #### LibreOffice
 
-For design of menu bar, see [bug 157708](https://bugs.documentfoundation.org/show_bug.cgi?id=157708).
+For the design of the menu bar, see [bug 157708](https://bugs.documentfoundation.org/show_bug.cgi?id=157708).
 
 #### GTK 3
 
@@ -335,7 +332,7 @@ For better results, use gtk3-classic.
 For better results, use gtk4-classic.
 
 If font rendering is bad, try to add in `~/.config/gtk-4.0/settings.ini`:
-```
+```ini
 [Settings]
 gtk-font-rendering=manual
 gtk-hint-font-metrics=1
@@ -346,24 +343,30 @@ gtk-xft-hinting=1
 
 #### GTK 5
 
-From [migrating guide](https://docs.gtk.org/gtk4/migrating-4to5.html#non-standard-css-extensions-are-going-away): *non-standard CSS extensions are going away [...] @define-color should be replaced [...] the color functions can all be replaced by combinations of calc() and color-mix()*.
+From the [migration guide](https://docs.gtk.org/gtk4/migrating-4to5.html#non-standard-css-extensions-are-going-away): *non-standard CSS extensions are going away [...] @define-color should be replaced [...] the color functions can all be replaced by combinations of calc() and color-mix()*.
 
 I think it would be nice to create a patch to fix this GTK regression.
 
+#### Qt 4
+
+You can run your program like this: `awf-qt4 -stylesheet /usr/share/themes/Human/qt4/qt.qss -style gtk`
+
 #### Qt 5 & 6
 
-For Qt, install GTK platform theme and [GlobalQSS](https://github.com/luigifab/globalqss) style plugin. But sadly, `box-shadow` and multiple `background` gradients are not supported, `border-radius` is not fully supported...
+Install the GTK platform theme and [GlobalQSS](https://github.com/luigifab/globalqss) style plugin. But sadly, `box-shadow` and multiple `background` gradients are not supported, `border-radius` is not fully supported.
 
-On Fedora with Qt 5, the GTK 3 platform theme *(qt5-qtbase-gui)* works better than on Debian *(qt5-gtk-platformtheme)*, but the fonts remain blurry, see [bug 2459509](https://bugzilla.redhat.com/show_bug.cgi?id=2459509).
+On Fedora with Qt 5, the GTK 3 platform theme *(qt5-qtbase-gui)* works better than on Debian *(qt5-gtk-platformtheme)*, but the fonts remain blurry, see [bug 2459509](https://bugzilla.redhat.com/show_bug.cgi?id=2459509). The same applies to openSUSE. To fix the problem, use a [fontconfig file](https://github.com/luigifab/awf-extended/blob/levelup/fonts.conf): `env FONTCONFIG_FILE=/.../fonts.conf awf-qt5`
+
+Without GlobalQSS, you can run your program like this: `awf-qt5 -stylesheet /usr/share/themes/Human/qt5/qt.qss`
 
 #### Xfce panels
 
 Unfortunately, the border cannot be removed, see [forum](https://forum.xfce.org/viewtopic.php?id=15112).\
 When a window is maximized, the window bottom border color is wrong and there is an offset of 1px.
 
-#### Windows shadow
+#### Window shadow
 
-With window compositor, the window/dialog/menu shadow can't be removed or configured.
+With a window compositor, the window/dialog/menu shadow can't be removed or configured.
 
 ## Customize
 
@@ -389,20 +392,26 @@ gsettings set org.gtk.Settings.Debug enable-inspector-keybinding true
 gsettings set org.gtk.gtk4.Settings.Debug enable-inspector-keybinding true
 ```
 
-Run [AWF](https://github.com/luigifab/awf-extended) with screenshot on theme reload:
+Run [AWF](https://github.com/luigifab/awf-extended) to take a screenshot on theme reload:
 ```bash
+awf-adw -s ~/a.png
+awf-hdy -s ~/h.png
 awf-gtk2 -s ~/2.png
 awf-gtk3 -s ~/3.png
 awf-gtk4 -s ~/4.png
+awf-qt4 -s ~/4.png
 awf-qt5 -s ~/5.png
 awf-qt6 -s ~/6.png
 ```
 
-Run [Entr](https://github.com/eradman/entr) to send the `SIGHUP` signal when files change to reload theme:
+Run [Entr](https://github.com/eradman/entr) to send the `SIGHUP` signal when files change to reload the theme:
 ```bash
+ls ~/.themes/Human*/gtk-4*/*.css | entr killall -s SIGHUP awf-adw
+ls ~/.themes/Human*/gtk-3*/*.css | entr killall -s SIGHUP awf-hdy
 ls ~/.themes/Human*/gtk-2*/gtkrc | entr killall -s SIGHUP awf-gtk2
 ls ~/.themes/Human*/gtk-3*/*.css | entr killall -s SIGHUP awf-gtk3
 ls ~/.themes/Human*/gtk-4*/*.css | entr killall -s SIGHUP awf-gtk4
+ls ~/.themes/Human*/qt4/*.qss | entr killall -s SIGHUP awf-qt4
 ls ~/.themes/Human*/qt5/*.qss | entr killall -s SIGHUP awf-qt5
 ls ~/.themes/Human*/qt6/*.qss | entr killall -s SIGHUP awf-qt6
 ```
@@ -416,12 +425,12 @@ composite dif.png 2.png dif.png
 eom dif.png &
 ```
 
-Run `colors.sh` to update colors. See also [technical information](https://github.com/mk-fg/clearlooks-phenix-humanity). For any issue and pull request, please add before/after screenshots.
+Run `colors.sh` to update colors. See also [technical information](https://github.com/mk-fg/clearlooks-phenix-humanity). For any issue or pull request, please add before/after screenshots.
 
 ## Copyright
 
-- Current version: 3.2.0 (07/07/2026)
-- Compatibility: GTK 2.24 / 3.24 / 4.8..4.23, Qt 5.15 / 6.0..6.11
+- Current version: 3.3.0 (01/01/2027)
+- Compatibility: GTK 2.24 / 3.24 / 4.8..4.24, Qt 4.8 / 5.15 / 6.9..6.12, Adwaita, Handy, Firefox 152..162
 - Links: [luigifab.fr](https://www.luigifab.fr/gtkqt/human-theme) - [github.com](https://github.com/luigifab/human-theme) - [mate-look.org](https://www.mate-look.org/p/1376363/) - [xfce-look.org](https://www.xfce-look.org/p/1376363/) - [ppa/dpa](https://launchpad.net/~luigifab/+archive/ubuntu/packages)
 
 This theme is provided under the terms of the **GNU GPLv3+** license.\

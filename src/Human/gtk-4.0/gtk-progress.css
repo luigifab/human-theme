@@ -1,5 +1,5 @@
 /**
- * Copyright 2020-2026 | Fabrice Creuzot (luigifab) <code~luigifab~fr>
+ * Copyright 2020-2027 | Fabrice Creuzot (luigifab) <code~luigifab~fr>
  * https://github.com/luigifab/human-theme
  *
  * Forked from
@@ -50,7 +50,7 @@ scale trough {
 		-1px -1px alpha(@slider_trough_bg, 0.35),
 		 1px  1px alpha(lighter(@theme_bg), 0.418),
 		inset -1px -1px @slider_trough_border,
-		inset  1px 1px @slider_trough_border;
+		inset  1px  1px @slider_trough_border;
 }
 
 scale:focus trough {
@@ -68,9 +68,6 @@ scale trough highlight {
 scale.vertical trough highlight {
 	min-width: 5px;
 	background:
-		radial-gradient(ellipse 50% 90%,
-			@slider_glaze_glow_center,
-			@slider_glaze_glow_edge),
 		linear-gradient(to right,
 			@slider_glaze_top,
 			@slider_glaze_mida 49%,
@@ -86,9 +83,6 @@ scale.vertical trough highlight {
 scale.horizontal trough highlight {
 	min-height: 5px;
 	background:
-		radial-gradient(ellipse 90% 50%,
-			@slider_glaze_glow_center,
-			@slider_glaze_glow_edge),
 		linear-gradient(to bottom,
 			@slider_glaze_top,
 			@slider_glaze_mida 49%,
@@ -269,18 +263,11 @@ levelbar:disabled {
 levelbar trough {
 	min-height: 10px; /* bug? */
 	border-radius: 2.75px;
-	background:
-		linear-gradient(to right,
-			alpha(@slider_trough_shadow_edge, 0.3),
-			alpha(@slider_trough_shadow, 0.3) 3px,
-			alpha(@slider_trough_shadow, 0) 5px),
-		linear-gradient(to bottom,
-			alpha(@slider_trough_shadow_edge, 0.3),
-			alpha(@slider_trough_shadow, 0.3) 3px,
-			alpha(@slider_trough_shadow, 0) 5px)
-		@slider_trough_bg;
+	background: @slider_trough_bg;
 	box-shadow:
 		inset -1px -1px @slider_trough_border,
+		inset  3px 3px @slider_trough_borbis,
+		inset  2px 2px @slider_trough_borbis,
 		inset  1px 1px @slider_trough_border;
 }
 
@@ -303,9 +290,6 @@ levelbar block.filled {
 
 levelbar.vertical block.filled {
 	background:
-		radial-gradient(ellipse 90% 50%,
-			@slider_glaze_glow_center,
-			@slider_glaze_glow_edge),
 		linear-gradient(to right,
 			@slider_glaze_top,
 			@slider_glaze_mida 49%,
@@ -320,9 +304,6 @@ levelbar.vertical block.filled {
 
 levelbar.horizontal block.filled {
 	background:
-		radial-gradient(ellipse 90% 50%,
-			@slider_glaze_glow_center,
-			@slider_glaze_glow_edge),
 		linear-gradient(to bottom,
 			@slider_glaze_top,
 			@slider_glaze_mida 49%,
@@ -337,9 +318,6 @@ levelbar.horizontal block.filled {
 
 levelbar.vertical.continuous block.filled:last-child {
 	background:
-		radial-gradient(ellipse 90% 50%,
-			@slider_glaze_glow_center,
-			@slider_glaze_glow_edge),
 		linear-gradient(to right,
 			@slider_glaze_top,
 			@slider_glaze_mida 49%,
@@ -354,9 +332,6 @@ levelbar.vertical.continuous block.filled:last-child {
 
 levelbar.horizontal.continuous block.filled:last-child {
 	background:
-		radial-gradient(ellipse 90% 50%,
-			@slider_glaze_glow_center,
-			@slider_glaze_glow_edge),
 		linear-gradient(to bottom,
 			@slider_glaze_top,
 			@slider_glaze_mida 49%,
@@ -431,8 +406,8 @@ progressbar trough {
 	background: @slider_trough_bg;
 	box-shadow:
 		inset -1px -1px @slider_trough_border,
-		inset  3px 3px alpha(shade(@theme_bg, 0.82), 0.26),
-		inset  2px 2px alpha(shade(@theme_bg, 0.82), 0.26),
+		inset  3px 3px @slider_trough_borbis,
+		inset  2px 2px @slider_trough_borbis,
 		inset  1px 1px @slider_trough_border;
 }
 
@@ -465,9 +440,6 @@ progressbar.horizontal trough progress {
 
 progressbar.vertical trough progress {
 	background:
-		radial-gradient(ellipse 50% 90%,
-			@slider_glaze_glow_center,
-			@slider_glaze_glow_edge),
 		linear-gradient(to right,
 			@slider_glaze_top,
 			@slider_glaze_mida 49%,
@@ -482,9 +454,6 @@ progressbar.vertical trough progress {
 
 progressbar.vertical trough progress.bottom {
 	background:
-		radial-gradient(ellipse 50% 90%,
-			@slider_glaze_glow_center,
-			@slider_glaze_glow_edge),
 		linear-gradient(to right,
 			@slider_glaze_top,
 			@slider_glaze_mida 49%,
@@ -500,9 +469,6 @@ progressbar.vertical trough progress.bottom {
 treeview.view.progressbar,
 progressbar.horizontal trough progress {
 	background:
-		radial-gradient(ellipse 90% 50%,
-			@slider_glaze_glow_center,
-			@slider_glaze_glow_edge),
 		linear-gradient(to bottom,
 			@slider_glaze_top,
 			@slider_glaze_mida 49%,
@@ -517,9 +483,6 @@ progressbar.horizontal trough progress {
 
 progressbar.horizontal trough progress.right {
 	background:
-		radial-gradient(ellipse 90% 50%,
-			@slider_glaze_glow_center,
-			@slider_glaze_glow_edge),
 		linear-gradient(to bottom,
 			@slider_glaze_top,
 			@slider_glaze_mida 49%,
@@ -538,6 +501,7 @@ progressbar.vertical text {
 
 progressbar.horizontal text {
 	margin: 0 0 -23px;
+	min-height: 23px;
 }
 
 /* --- progress bar in status bar --- */
@@ -549,6 +513,7 @@ statusbar progressbar.horizontal {
 
 statusbar progressbar.horizontal text {
 	margin: 0 0 -18px;
+	min-height: 18px;
 	line-height: 10px;
 }
 

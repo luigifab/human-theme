@@ -1,8 +1,8 @@
 Name:          human-theme-gtk
-Version:       3.2.0
+Version:       3.3.0
 Release:       %mkrel 1
-Summary:       Human theme for GTK
-Summary(fr):   Thème Human pour GTK
+Summary:       Human theme for GTK/Qt/Firefox
+Summary(fr):   Thème Human pour GTK/Qt/Firefox
 License:       GPLv3+ and LGPLv2+ and CC-BY-SA
 Group:         Graphical desktop/MATE
 URL:           https://github.com/luigifab/human-theme
@@ -29,7 +29,7 @@ After uninstallation be sure to remove the config file:
  /etc/profile.d/human-theme-gtk.sh}
 
 %description -l fr %{expand:
-Ce thème est principalement destiné pour les environnements
+Ce thème est principalement destiné aux environnements
 de bureau MATE et Xfce.
 
 Après l'installation vous devez redémarrer votre session.
@@ -40,6 +40,7 @@ Après la désinstallation, veillez à supprimer le fichier de config :
 %prep
 %setup -q -n human-theme-%{version}
 sed -i 's/IconTheme=gnome/IconTheme=mate/g' src/*/index.theme
+sed -i 's/gnome/mate/g' src/*/firefox/firefox.css
 
 %install
 install -dm 755 %{buildroot}%{_datadir}/themes/
@@ -62,6 +63,9 @@ install -Dpm 644 data/profile.sh %{buildroot}%{_sysconfdir}/profile.d/%{name}.sh
 
 
 %changelog
+* Fri Jan 01 2027 Fabrice Creuzot <code@luigifab.fr> - 3.3.0-1.mga
+- New upstream release
+
 * Tue Jul 07 2026 Fabrice Creuzot <code@luigifab.fr> - 3.2.0-1.mga
 - New upstream release
 
@@ -88,6 +92,8 @@ install -Dpm 644 data/profile.sh %{buildroot}%{_sysconfdir}/profile.d/%{name}.sh
 
 * Fri Feb 02 2024 Fabrice Creuzot <code@luigifab.fr> - 2.2.0-1.mga
 - Initial Mageia package release (Closes: mbz#32817)
+
+
 
 
 

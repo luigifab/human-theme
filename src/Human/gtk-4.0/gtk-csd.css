@@ -1,5 +1,5 @@
 /**
- * Copyright 2020-2026 | Fabrice Creuzot (luigifab) <code~luigifab~fr>
+ * Copyright 2020-2027 | Fabrice Creuzot (luigifab) <code~luigifab~fr>
  * https://github.com/luigifab/human-theme
  *
  * Forked from
@@ -22,7 +22,7 @@
  * GNU General Public License (GPL) for more details.
  */
 
-/* --- window (title & border) -- (solid-csd without compositor, csd with compositor, ssd with muffin/mutter) --- */
+/* --- window (title & border) --- (solid-csd without compositor, csd with compositor, ssd with muffin/mutter) --- */
 /* window or dialog / with or without compositor / .titlebutton.icon .titlebutton.appmenu */
 /* solid-csd + ssd + csd because headerbar can also be used with window decorator */
 
@@ -58,13 +58,17 @@
 .background.csd,
 .background.csd headerbar,
 .background.ssd,
-.background.ssd headerbar {
+.background.ssd headerbar,
+.background dialog-host dialog floating-sheet sheet              /* adwaita dialog */,
+.background dialog-host dialog floating-sheet sheet .heading-bin /* adwaita alertdialog */ {
 	border-radius: 7px 7px 0 0;
 }
 
 .background.csd,
 .background.ssd,
-.background.solid-csd {
+.background.solid-csd,
+.background dialog-host dialog floating-sheet sheet .response-area /* adwaita dialog */,
+.background dialog-host dialog floating-sheet sheet toolbarview    /* adwaita main window */ {
 	padding: 3px;
 	border: 1px solid #6F6358; /* @todo metacity */
 	border-top: 0;
@@ -75,6 +79,18 @@
 		inset 1px 0 shade(@theme_bg, 1.2),   /* left */
 		inset -1px 0 shade(@theme_bg, 0.88), /* right */
 		inset 0 -1px shade(@theme_bg, 0.88); /* bottom */
+}
+
+.background dialog-host dialog floating-sheet sheet .body-scrolled-window .body /* adwaita alertdialog */ {
+	padding: 10px 20px;
+	border-left: 1px solid #6F6358; /* @todo metacity */
+	border-right: 1px solid #6F6358; /* @todo metacity */
+	/* border-radius: 8px 8px 0 0; */
+	background-color: @theme_bg;
+	/* BEVEL FOCUSED / 3d beveled frame */
+	box-shadow:
+		inset 1px 0 shade(@theme_bg, 1.2),   /* left */
+		inset -1px 0 shade(@theme_bg, 0.88); /* bottom */
 }
 
 .background.csd.popup,
@@ -89,7 +105,10 @@
 
 .background.csd headerbar,
 .background.ssd headerbar,
-.background.solid-csd headerbar {
+.background.solid-csd headerbar,
+.background.csd.message > box.titlebar,
+.background.solid-csd.message > box.titlebar,
+window dialog-host dialog floating-sheet sheet .heading-bin /* adwaita alertdialog */ {
 	margin: -3px -4px 0;
 	padding: 0;
 	min-height: 22px;
@@ -125,7 +144,9 @@
 
 .background.csd headerbar label.title,
 .background.ssd headerbar label.title,
-.background.solid-csd headerbar label.title {
+.background.solid-csd headerbar label.title,
+.background.csd.message > box.titlebar label.title,
+.background.solid-csd.message > box.titlebar label.title {
 	padding-top: 2px;
 	font-weight: bold;
 }
@@ -205,6 +226,14 @@
 	border-radius: 3px;
 }
 
+.background.csd dialog-host headerbar menubutton button,
+.background.csd dialog-host headerbar menubutton button.toggle,
+.background.solid-csd dialog-host headerbar menubutton button,
+.background.solid-csd dialog-host headerbar menubutton button.toggle {
+	margin: 0;
+	padding: 0;
+}
+
 .background.csd headerbar button label,
 .background.ssd headerbar button label,
 .background.solid-csd headerbar button label {
@@ -268,6 +297,45 @@
 		shade(@theme_selected_bg, 0.9));
 }
 
+.background.csd headerbar windowcontrols button.minimize image,
+.background.csd headerbar windowcontrols button.maximize image,
+.background.csd headerbar windowcontrols button.close image,
+.background.ssd headerbar windowcontrols button.minimize image,
+.background.ssd headerbar windowcontrols button.maximize image,
+.background.ssd headerbar windowcontrols button.close image,
+.background.solid-csd headerbar windowcontrols button.minimize image,
+.background.solid-csd headerbar windowcontrols button.maximize image,
+.background.solid-csd headerbar windowcontrols button.close image {
+	/* <draw_ops name="*_button_icon"> same icons as marco, icon from icon theme is hidden */
+	color: transparent;
+	background-repeat: no-repeat;
+	background-position: center;
+}
+
+.background.csd headerbar windowcontrols button.minimize image,
+.background.ssd headerbar windowcontrols button.minimize image,
+.background.solid-csd headerbar windowcontrols button.minimize image {
+	background-image: url("../images/titlebutton-minimize.svg");
+}
+
+.background.csd headerbar windowcontrols button.maximize image,
+.background.ssd headerbar windowcontrols button.maximize image,
+.background.solid-csd headerbar windowcontrols button.maximize image {
+	background-image: url("../images/titlebutton-maximize.svg");
+}
+
+.background.csd headerbar windowcontrols button.close image,
+.background.ssd headerbar windowcontrols button.close image,
+.background.solid-csd headerbar windowcontrols button.close image {
+	background-image: url("../images/titlebutton-close.svg");
+}
+
+.background.csd.maximized headerbar windowcontrols button.maximize image,
+.background.ssd.maximized headerbar windowcontrols button.maximize image,
+.background.solid-csd.maximized headerbar windowcontrols button.maximize image {
+	background-image: url("../images/titlebutton-restore.svg");
+}
+
 /* --- window (title & border) backdrop --- */
 
 .background.csd:backdrop,
@@ -283,10 +351,11 @@
 
 .background.csd:backdrop headerbar,
 .background.ssd:backdrop headerbar,
-.background.solid-csd:backdrop headerbar {
+.background.solid-csd:backdrop headerbar,
+.background:backdrop dialog-host dialog floating-sheet sheet .heading-bin /* adwaita alertdialog */ {
 	color: mix(@theme_fg, @theme_bg, 0.45);
 	/* <draw_ops name="bevel_unfocused"> rectangle */
-	border: 1px solid shade(@theme_bg, 0.55);
+	border-color: shade(@theme_bg, 0.55);
 	/* <draw_ops name="bevel_unfocused"> fancy gradient */
 	background: linear-gradient(to bottom,
 		shade(@theme_bg, 0.99),
@@ -340,6 +409,30 @@
 .background.ssd:backdrop headerbar windowcontrols button:hover,
 .background.solid-csd:backdrop headerbar windowcontrols button:hover {
 	/* @todo */
+}
+
+.background.csd:backdrop headerbar windowcontrols button.minimize image,
+.background.ssd:backdrop headerbar windowcontrols button.minimize image,
+.background.solid-csd:backdrop headerbar windowcontrols button.minimize image {
+	background-image: url("../images/titlebutton-minimize-backdrop.svg");
+}
+
+.background.csd:backdrop headerbar windowcontrols button.maximize image,
+.background.ssd:backdrop headerbar windowcontrols button.maximize image,
+.background.solid-csd:backdrop headerbar windowcontrols button.maximize image {
+	background-image: url("../images/titlebutton-maximize-backdrop.svg");
+}
+
+.background.csd:backdrop headerbar windowcontrols button.close image,
+.background.ssd:backdrop headerbar windowcontrols button.close image,
+.background.solid-csd:backdrop headerbar windowcontrols button.close image {
+	background-image: url("../images/titlebutton-close-backdrop.svg");
+}
+
+.background.csd.maximized:backdrop headerbar windowcontrols button.maximize image,
+.background.ssd.maximized:backdrop headerbar windowcontrols button.maximize image,
+.background.solid-csd.maximized:backdrop headerbar windowcontrols button.maximize image {
+	background-image: url("../images/titlebutton-restore-backdrop.svg");
 }
 
 /* --- window (title & border) maximized --- */

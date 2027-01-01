@@ -1,14 +1,13 @@
 Name:          human-theme-gtk
-Version:       3.2.0
+Version:       3.3.0
 Release:       1%{?dist}
-Summary:       Human theme for GTK
-Summary(fr):   Thème Human pour GTK
+Summary:       Human theme for GTK/Qt/Firefox
+Summary(fr):   Thème Human pour GTK/Qt/Firefox
 License:       GPL-3.0-or-later and LGPL-2.1-or-later and CC-BY-SA-3.0
 URL:           https://github.com/luigifab/human-theme
 Source0:       %{url}/archive/v%{version}/%{name}-%{version}.tar.gz
 
 BuildArch:     noarch
-BuildRequires: aspell-fr
 Recommends:    mate-icon-theme
 Recommends:    dmz-cursor-themes
 Recommends:    gtk-murrine-engine
@@ -29,7 +28,7 @@ After uninstallation be sure to remove the config file:
  /etc/profile.d/human-theme-gtk.sh}
 
 %description -l fr %{expand:
-Ce thème est principalement destiné pour les environnements
+Ce thème est principalement destiné aux environnements
 de bureau MATE et Xfce.
 
 Après l'installation vous devez redémarrer votre session.
@@ -40,6 +39,7 @@ Après la désinstallation, veillez à supprimer le fichier de config :
 %prep
 %setup -q -n human-theme-%{version}
 sed -i 's/IconTheme=gnome/IconTheme=mate/g' src/*/index.theme
+sed -i 's/gnome/mate/g' src/*/firefox/firefox.css
 
 %install
 install -dm 755 %{buildroot}%{_datadir}/themes/
@@ -62,6 +62,12 @@ install -Dpm 644 data/profile.sh %{buildroot}%{_sysconfdir}/profile.d/%{name}.sh
 
 
 %changelog
+* Fri Jan 01 2027 Fabrice Creuzot <code@luigifab.fr> - 3.3.0-1
+- New upstream release
+
+* Mon Nov 02 2026 Fabrice Creuzot <code@luigifab.fr> - 3.2.0-3
+- Remove aspell-fr
+
 * Tue Jul 07 2026 Fabrice Creuzot <code@luigifab.fr> - 3.2.0-1
 - New upstream release
 
